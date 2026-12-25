@@ -15,7 +15,7 @@ int main() {
   cout << "Enter side count: ";
   cin >> n;
 
-  R3 = (a * sqrt(3.0)) / 3.0;
+  R3 = (a * sqrt(3.0)) / 3.0 + 10;
   R5 = a * sqrt(0.5 + (sqrt(5.0) / 10.0));
   R8 = a * sqrt(1.0 + (sqrt(2.0) / 2.0));
   R10 = (a / 2.0) * (1.0 + sqrt(5.0));
