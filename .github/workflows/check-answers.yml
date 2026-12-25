@@ -1,0 +1,22 @@
+name: Check Answers in Pull Request
+
+on:
+  pull_request:
+    branches: [ "main" ]
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Build Solution
+        run: g++ -std=c++17 linearAlgor/main.cpp -o solution
+
+      - name: Build Tester
+        run: g++ -std=c++17 tester/tester.cpp -o run_tester
+
+      - name: Run Tests
+        run: ./run_tester
